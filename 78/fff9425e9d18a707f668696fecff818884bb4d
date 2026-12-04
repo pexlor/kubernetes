@@ -1,0 +1,21 @@
+pkg/scheduler/backend/cache/cache.go
+  s_26031c8bdf2803::t_9a072648f62cc0 750-757
+pkg/scheduler/backend/cache/cache_test.go
+  s_26031c8bdf2803::t_3eff9a7edbe884 3021-3057
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "78fff9425e9d18a707f668696fecff818884bb4d",
+  "prompts": {},
+  "sessions": {
+    "s_26031c8bdf2803": {
+      "agent_id": {
+        "tool": "cowizard",
+        "id": "a1c2adaa-73fa-4a4f-a37d-8160c55d2cab",
+        "model": "DeepSeek-V41-Flash-1017"
+      },
+      "human_author": "pexlor <101873423@qq.com>"
+    }
+  }
+}
