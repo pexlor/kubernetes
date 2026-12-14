@@ -1,0 +1,16 @@
+pkg/scheduler/backend/cache/cache.go
+  h_c31484605d3ad7 751-754
+pkg/scheduler/backend/cache/cache_test.go
+  h_c31484605d3ad7 3062-3063
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "1d9a841f54602dff16fbb758c9a12486430c6394",
+  "prompts": {},
+  "humans": {
+    "h_c31484605d3ad7": {
+      "author": "pexlor <1018734423@qq.com>"
+    }
+  }
+}
